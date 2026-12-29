@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#30264f"><title>Workspace | TrustLedger</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-page">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand-lockup brand-link" href="dashboard.html"><div class="brand-mark">T</div><span class="brand-name">TRUSTLEDGER</span></a>
+      <p class="side-label">WORKSPACE</p><nav class="side-nav" id="sideNav" aria-label="Main navigation"></nav>
+      <div class="sidebar-bottom"><div class="security-pill"><span></span> Secure workspace</div>Clearer transactions. Stronger trust.<br>TrustLedger © 2026</div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><div class="topbar-left"><button class="mobile-menu" id="mobileMenu" aria-label="Open navigation">☰</button><span class="topbar-title">Workspace <span>/</span> <strong id="topRole">Overview</strong></span></div>
+        <div class="top-actions"><span class="live-label"><i></i> LIVE DATA</span><div class="user-chip"><div class="avatar" id="avatar">T</div><span id="userLabel">Loading…</span></div><button id="logoutButton" class="quiet-button">Sign out</button></div>
+      </header>
+      <div class="dashboard-wrap">
+        <div class="welcome-row"><div><p class="eyebrow" id="welcomeEyebrow">YOUR WORKSPACE</p><h1 id="dashboardTitle">Welcome back.</h1><p class="dashboard-description" id="dashboardDescription">Loading your workspace data…</p></div><span class="date-pill" id="todayLabel"></span></div>
+        <div id="dashboardContent"><div class="loading-card"><span class="loader"></span> Loading your live workspace data…</div></div>
+        <div class="dashboard-note"><strong>TrustLedger keeps every important step visible.</strong><p>Workspace figures are loaded from your PostgreSQL database and scoped to your account permissions.</p></div>
+      </div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/dashboard.js" defer></script>
+</body></html>

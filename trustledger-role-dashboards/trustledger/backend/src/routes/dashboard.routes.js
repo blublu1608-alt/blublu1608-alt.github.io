@@ -1,0 +1,12 @@
+const express = require('express');
+const controller = require('../controllers/dashboard.controller');
+const { authenticateRequest, requireRole } = require('../services/auth.service');
+const router = express.Router();
+router.use(authenticateRequest);
+router.get('/overview', controller.getOverview);
+router.post('/products', requireRole('seller'), controller.createProduct);
+router.patch('/products/:id', requireRole('seller'), controller.updateProduct);
+router.patch('/orders/:id/status', requireRole('seller'), controller.updateSellerOrder);
+router.post('/orders/:id/confirm-delivery', requireRole('buyer'), controller.confirmDelivery);
+router.post('/transactions/:id/review', requireRole('admin'), controller.reviewTransaction);
+module.exports = router;
