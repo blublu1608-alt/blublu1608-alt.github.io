@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 3 - Grade Calculator</title>
+  <link rel="stylesheet" href="ex3.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>VNU-IS&reg; Academic Portal &sect;</h2>
+    <p>Passing Standard: Average grade &ge; 5.0</p>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>Subject</th>
+          <th>Grade</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Calculus I</td>
+          <td class="grade-cell">8.5</td>
+        </tr>
+        <tr>
+          <td>Programming Fundamentals</td>
+          <td class="grade-cell">9.0</td>
+        </tr>
+        <tr>
+          <td>Web Development</td>
+          <td class="grade-cell">7.5</td>
+        </tr>
+        <tr>
+          <td>Database Systems</td>
+          <td class="grade-cell">8.0</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <button onclick="calculateAverage()">Calculate Average</button>
+    
+    <div id="resultArea" class="result"></div>
+  </div>
+
+  <script src="ex3.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4 - Restaurant Menu</title>
+  <link rel="stylesheet" href="ex4.css">
+</head>
+<body>
+
+  <div class="menu-container">
+    <div class="header">
+      <h2>Grand Restaurant Interface</h2>
+      <button id="filterBtn" onclick="filterMenu()">Filter: Vegetarian Only</button>
+    </div>
+
+    <div class="menu-section">
+      <h3>Appetizers &reg;</h3>
+      <ul class="item-list">
+        <li class="menu-item veg">
+          <span>Spring Rolls <span class="badge">Veg</span></span>
+          <span class="price">&ge; 5.00</span>
+        </li>
+        <li class="menu-item">
+          <span>Chicken Wings</span>
+          <span class="price">&ge; 7.50</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="menu-section">
+      <h3>Main Course &sect;</h3>
+      <ul class="item-list">
+        <li class="menu-item">
+          <span>Beef Steak</span>
+          <span class="price">&ge; 25.00</span>
+        </li>
+        <li class="menu-item veg">
+          <span>Mushroom Risotto <span class="badge">Veg</span></span>
+          <span class="price">&ge; 18.00</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="menu-section">
+      <h3>Desserts</h3>
+      <ul class="item-list">
+        <li class="menu-item veg">
+          <span>Cheesecake <span class="badge">Veg</span></span>
+          <span class="price">&ge; 6.50</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="menu-section">
+      <h3>Drinks</h3>
+      <ul class="item-list">
+        <li class="menu-item veg">
+          <span>Fresh Lemonade <span class="badge">Veg</span></span>
+          <span class="price">&ge; 3.00</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="ex4.js"></script>
+</body>
+</html>
